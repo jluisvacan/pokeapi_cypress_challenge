@@ -1,0 +1,39 @@
+{
+  "name": "pokeapi-cypress-qa",
+  "version": "1.0.0",
+  "description": "Automatización de PokéAPI (REST) y de una UI de prueba con Cypress + Cucumber (Gherkin) + Allure",
+  "private": true,
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "allowScripts": {
+    "cypress": true,
+    "esbuild": true,
+    "@badeball/cypress-cucumber-preprocessor": true
+  },
+  "scripts": {
+    "serve": "http-server app -a 127.0.0.1 -p 3000 -c-1 --silent",
+    "cy:open": "cypress open",
+    "allure:clean": "node scripts/clean.js",
+    "allure:generate": "allure generate allure-results",
+    "allure:open": "allure open allure-report",
+    "report": "npm run allure:generate && npm run allure:open",
+    "pretest": "npm run allure:clean",
+    "test": "node scripts/run-cypress.js --report",
+    "test:api": "node scripts/run-cypress.js @api --report",
+    "test:frontend": "node scripts/run-cypress.js @frontend --report",
+    "test:regression": "npm run allure:clean && node scripts/run-cypress.js --report",
+    "pretest:api": "npm run allure:clean",
+    "pretest:frontend": "npm run allure:clean"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+    "allure": "^3.0.0",
+    "allure-cypress": "^3.12.2",
+    "cypress": "^16.4.0",
+    "cypress-on-fix": "^1.0.0",
+    "esbuild": "^0.24.0",
+    "http-server": "^14.1.1"
+  }
+}

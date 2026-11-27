@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buscador de Pokémon</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Buscador de Pokémon</h1>
+    <form id="search-form" novalidate>
+      <label for="pokemon-id">ID del Pokémon</label>
+      <div class="row">
+        <input id="pokemon-id" data-cy="pokemon-id-input" type="number" min="1" inputmode="numeric" />
+        <button type="submit" data-cy="search-button">Buscar</button>
+      </div>
+    </form>
+
+    <p id="error" data-cy="error-message" role="alert" hidden></p>
+
+    <section id="card" data-cy="pokemon-card" hidden>
+      <h2 data-cy="pokemon-name"></h2>
+      <p class="meta">ID <span data-cy="pokemon-id"></span></p>
+      <ul id="types" aria-label="Tipos"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
