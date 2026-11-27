@@ -36,7 +36,7 @@ Feature: PokéAPI REST API - /pokemon/{id|name} endpoint
 
     Examples:
       | pokemon   |
-      | nidorina  |
       | bulbasaur |
       | squirtle  |
+      | nidorina  |
     

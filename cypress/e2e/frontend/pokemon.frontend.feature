@@ -7,10 +7,10 @@ Feature: Frontend and Backend integration - Pokémon search
 
   @TC06 @smoke
   Scenario: TC06 - Search for a Pokémon by ID from the interface
-    When I enter the ID 7 and click the search button
+    When I enter the ID 25 and click the search button
     Then the backend responds with status code 200
-    And the backend returns the data of the Pokémon "squirtle"
-    And the frontend shows the correct name, ID and types of the Pokémon "squirtle"
+    And the backend returns the data of the Pokémon "pikachu"
+    And the frontend shows the correct name, ID and types of the Pokémon "pikachu"
   
   @TC07
   Scenario: TC07 - The interface reports when the Pokémon does not exist

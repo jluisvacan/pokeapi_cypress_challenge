@@ -1,19 +1,17 @@
 {
   "pokemon": {
-    "charizard":   { "id": 6, "name": "charizard", "types": ["fire", "flying"],  "abilities": ["blaze", "solar-power"] },
-    "bulbasaur":   { "id": 1,  "name": "bulbasaur","types": ["grass", "poison"], "abilities": ["overgrow", "chlorophyll"] },
-    "squirtle":    { "id": 7,  "name": "squirtle", "types": ["water"],           "abilities": ["torrent", "rain-dish"] },
-    "nidorina":    { "id": 30, "name": "nidorina", "types": ["poison"],          "abilities": ["poison-point", "rivalry", "hustle"] }
+    "pikachu":     { "id": 25, "name": "pikachu",   "types": ["electric"],        "abilities": ["static", "lightning-rod"] },
+    "charizard":   { "id": 6,  "name": "charizard", "types": ["fire", "flying"],  "abilities": ["blaze", "solar-power"] },
+    "bulbasaur":   { "id": 1,  "name": "bulbasaur", "types": ["grass", "poison"], "abilities": ["overgrow", "chlorophyll"] },
+    "squirtle":    { "id": 7,  "name": "squirtle",  "types": ["water"],           "abilities": ["torrent", "rain-dish"] },
+    "nidorina":    { "id": 30, "name": "nidorina",  "types": ["poison"],          "abilities": ["poison-point", "rivalry", "hustle"] }
   },
   "invalid": {
-  "id": 9999999,
-  "expectedError": { "status": 404, "message": "Not Found" }
+    "id": 9999999,
+    "expectedError": { "status": 404, "message": "Not Found" }
   },
   "ui": {
     "notFoundMessage": "Pokémon no encontrado",
     "emptyInputMessage": "Introduce un ID de Pokémon"
-  },
-  "contract": {
-    "statNames": ["hp", "attack", "defense", "special-attack", "special-defense", "speed"]
   }
 }

@@ -47,8 +47,8 @@ jobs:
       - name: Instalando dependencias
         run: npm install
 
-      - name: Ejecuctando casos de prueba para regresion
-        run: npm run test:regression
+      - name: Ejecutando casos de prueba (${{ env.SUITE }})
+        run: npm run "$SUITE"
 
       - name: Subiendo Reporte Allure
         uses: actions/upload-artifact@v6
@@ -57,7 +57,7 @@ jobs:
           name: allure-report
           path: allure-report
 
-      - name: Subiendo schreenshots de fallos
+      - name: Subiendo screenshots de fallos
         uses: actions/upload-artifact@v6
         if: failure()
         with:
